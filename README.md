@@ -27,5 +27,6 @@ Using the Selection Pane: I opened up Excel's Selection Pane on the far right. T
   Formatting Fixes: Once the numbers were linked, they initially turned black and vanished against the dark blue background. I reformatted the text to bold white, scaled up the size, and made sure everything lined up perfectly.
 
 It took a lot of troubleshooting, but wrestling with these bugs taught me way more about how Excel handles objects than a smooth project ever could
+
 <img width="350" height="274" alt="my ecommerce sales dashboard" src="https://github.com/user-attachments/assets/f7e4b17b-4511-4385-997d-67fd691ff3da" />
 
